@@ -1,0 +1,5 @@
+{
+  "name": "Gestor Waplay",
+  "description": "Gestor de planos, clientes, produtos e financeiro para streaming.",
+  "requestFramePermissions": []
+}
